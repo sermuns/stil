@@ -17,7 +17,7 @@ maud = "0.27"
 time = { version = "0.3", features = ["formatting", "local-offset", "macros"], default-features = false }
 
 [build-dependencies]
-base64 = "0.22"
+base64 = "0.23"
 
 [profile.release]
 opt-level = 3
